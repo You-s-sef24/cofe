@@ -19,7 +19,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="flex w-full flex-col items-center justify-center gap-14 px-4">
+    <div className="flex w-full flex-col items-center justify-center gap-14 px-4 bg-neutral-50">
       <HeroSection />
       <ImagesCarousel images={images} altTexts={altTexts} />
       <ContactSection />

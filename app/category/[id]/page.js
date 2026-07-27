@@ -3,7 +3,7 @@
 import Gallery from "@/components/Gallery";
 import { useParams } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, Sparkles } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import PriceInquirySection from "@/components/PriceInquirySection";
 
 export default function CategoryItems() {
@@ -96,24 +96,6 @@ export default function CategoryItems() {
                         <p className="text-sm font-medium text-gray-500">
                             Showing <span className="text-blue-950 font-bold">{images.length}</span> items
                         </p>
-                    </div>
-
-                    <div className="flex items-center gap-2 overflow-x-auto pt-4 pb-2 no-scrollbar">
-                        {categories.map((cat) => {
-                            const isActive = cat.id === id;
-                            return (
-                                <Link
-                                    key={cat.id}
-                                    href={`/category/${cat.id}`}
-                                    className={`whitespace-nowrap px-4 py-2 rounded-full text-xs font-semibold transition-all ${isActive
-                                        ? "bg-blue-900 text-white shadow-md shadow-blue-900/10"
-                                        : "bg-white text-gray-600 border border-gray-200 hover:bg-gray-100 hover:text-gray-900"
-                                        }`}
-                                >
-                                    {cat.name}
-                                </Link>
-                            );
-                        })}
                     </div>
                 </div>
 
