@@ -100,7 +100,7 @@ export default function CategoryItems() {
                 </div>
 
                 <Gallery images={images} categoryName={activeCategory.name} />
-                <PriceInquirySection categoryName={activeCategory.name} />
+                <PriceInquirySection />
             </div>
         </div>
     );

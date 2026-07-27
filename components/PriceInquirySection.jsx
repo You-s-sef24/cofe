@@ -10,9 +10,7 @@ const emailSchema = z.object({
     .email("Please enter a valid email address"),
 });
 
-export default function PriceInquirySection({
-  categoryName = "this category",
-}) {
+export default function PriceInquirySection() {
   const [email, setEmail] = useState("");
 
   function handleSubmit(e) {
